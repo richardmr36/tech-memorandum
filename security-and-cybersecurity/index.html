@@ -1,0 +1,1913 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A personal quick-reference wiki for technical definitions">
+      
+      
+        <meta name="author" content="richardmr36">
+      
+      
+      
+        <link rel="prev" href="../data-formats-and-standards/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Security & Cybersecurity - Tech Memorandum</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#security-cybersecurity" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Tech Memorandum" class="md-header__button md-logo" aria-label="Tech Memorandum" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Tech Memorandum
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Security & Cybersecurity
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../system-design-and-architecture/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  System Design & Architecture
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../data-and-databases/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Data & Databases
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../web-and-apis/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Web & APIs
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../cloud-and-devops/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cloud & DevOps
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../spring-and-java-frameworks/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Spring & Java Frameworks
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../software-testing/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Software Testing
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../general-programming-concepts/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  General Programming Concepts
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../observability-and-distributed-systems/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Observability & Distributed Systems
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../engineering-processes/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Engineering Processes
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../data-formats-and-standards/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Data Formats & Standards
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Security & Cybersecurity
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Tech Memorandum" class="md-nav__button md-logo" aria-label="Tech Memorandum" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Tech Memorandum
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../system-design-and-architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    System Design & Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-and-databases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data & Databases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../web-and-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web & APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cloud-and-devops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cloud & DevOps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../spring-and-java-frameworks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spring & Java Frameworks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../software-testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Software Testing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../general-programming-concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    General Programming Concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../observability-and-distributed-systems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Observability & Distributed Systems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../engineering-processes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Engineering Processes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-formats-and-standards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Formats & Standards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security & Cybersecurity
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security & Cybersecurity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#security-fundamentals" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security Fundamentals
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Security Fundamentals">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#assets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#threats" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Threats
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vulnerability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vulnerability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#network-security-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network Security Controls
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Network Security Controls">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#firewall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Firewall
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#web-proxy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Web Proxy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#network-access-control-nac" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network Access Control (NAC)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vpn-virtual-private-network" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VPN (Virtual Private Network)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#email-filtering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Email Filtering
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#host-security-threat-detection-and-prevention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Host Security Threat Detection and Prevention
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#intrusion-detection-and-prevention-systems-idsips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Intrusion Detection and Prevention Systems (IDS/IPS)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honeypots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honeypots
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#defense-in-depth" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Defense-in-Depth
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attack-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attack Vectors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Attack Vectors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#social-engineering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Social Engineering
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#malware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Malware
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#smishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#botnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Botnet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#distributed-denial-of-service-ddos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Distributed Denial of Service (DDoS)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#advanced-persistent-threat-apt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Advanced Persistent Threat (APT)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ransomware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ransomware
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identity-access-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identity &amp; Access Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Identity &amp; Access Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authorization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authorization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#multifactor-authentication-mfa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Multifactor Authentication (MFA)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cryptography
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cryptography">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cryptography_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#encoding-obfuscation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Encoding (Obfuscation)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#encryption" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Encryption
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-governance-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Governance Roles
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Data Governance Roles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#data-custodian-responsibilities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Custodian Responsibilities
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#security-fundamentals" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security Fundamentals
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Security Fundamentals">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#assets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#threats" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Threats
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vulnerability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vulnerability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#network-security-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network Security Controls
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Network Security Controls">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#firewall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Firewall
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#web-proxy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Web Proxy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#network-access-control-nac" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network Access Control (NAC)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vpn-virtual-private-network" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VPN (Virtual Private Network)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#email-filtering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Email Filtering
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#host-security-threat-detection-and-prevention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Host Security Threat Detection and Prevention
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#intrusion-detection-and-prevention-systems-idsips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Intrusion Detection and Prevention Systems (IDS/IPS)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honeypots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honeypots
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#defense-in-depth" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Defense-in-Depth
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attack-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attack Vectors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Attack Vectors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#social-engineering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Social Engineering
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#malware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Malware
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#smishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#botnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Botnet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#distributed-denial-of-service-ddos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Distributed Denial of Service (DDoS)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#advanced-persistent-threat-apt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Advanced Persistent Threat (APT)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ransomware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ransomware
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identity-access-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identity &amp; Access Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Identity &amp; Access Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authorization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authorization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#multifactor-authentication-mfa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Multifactor Authentication (MFA)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cryptography
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cryptography">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cryptography_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#encoding-obfuscation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Encoding (Obfuscation)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#encryption" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Encryption
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-governance-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Governance Roles
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Data Governance Roles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#data-custodian-responsibilities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Custodian Responsibilities
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="security-cybersecurity">Security &amp; Cybersecurity<a class="headerlink" href="#security-cybersecurity" title="Permanent link">&para;</a></h1>
+<h2 id="security-fundamentals">Security Fundamentals<a class="headerlink" href="#security-fundamentals" title="Permanent link">&para;</a></h2>
+<h3 id="assets">Assets<a class="headerlink" href="#assets" title="Permanent link">&para;</a></h3>
+<p>Assets are the "things" we are trying to protect, consisting of people, property, and information.</p>
+<h3 id="threats">Threats<a class="headerlink" href="#threats" title="Permanent link">&para;</a></h3>
+<p>Threats are anything that represents potential harm to the company or its people. They can be intentional, unintentional, or bad business practices and cannot always be controlled.</p>
+<h3 id="vulnerability">Vulnerability<a class="headerlink" href="#vulnerability" title="Permanent link">&para;</a></h3>
+<p>A vulnerability is a weakness or gap in an organisation's protection efforts. Vulnerabilities can be exploited by threats to gain unauthorized access to an asset.</p>
+<h3 id="risk">Risk<a class="headerlink" href="#risk" title="Permanent link">&para;</a></h3>
+<p>Risk is the intersection of assets, threats, and vulnerabilities — the potential for loss, damage, or destruction of an asset because of a threat exploiting a vulnerability.</p>
+<h2 id="network-security-controls">Network Security Controls<a class="headerlink" href="#network-security-controls" title="Permanent link">&para;</a></h2>
+<h3 id="firewall">Firewall<a class="headerlink" href="#firewall" title="Permanent link">&para;</a></h3>
+<p>A system that monitors and controls incoming and outgoing network traffic based on predetermined security rules.</p>
+<h3 id="web-proxy">Web Proxy<a class="headerlink" href="#web-proxy" title="Permanent link">&para;</a></h3>
+<p>An intermediary between the user's computer and the internet, providing anonymity and determining access to sites.</p>
+<h3 id="network-access-control-nac">Network Access Control (NAC)<a class="headerlink" href="#network-access-control-nac" title="Permanent link">&para;</a></h3>
+<p>Provides network visibility and access management through policy enforcement on devices and users of corporate networks.</p>
+<h3 id="vpn-virtual-private-network">VPN (Virtual Private Network)<a class="headerlink" href="#vpn-virtual-private-network" title="Permanent link">&para;</a></h3>
+<p>Extends a private network across a public network, enabling users to securely send and receive data across a shared public network.</p>
+<h3 id="email-filtering">Email Filtering<a class="headerlink" href="#email-filtering" title="Permanent link">&para;</a></h3>
+<p>A security solution that detects and blocks malware, phishing, and other threats delivered via email.</p>
+<h3 id="host-security-threat-detection-and-prevention">Host Security Threat Detection and Prevention<a class="headerlink" href="#host-security-threat-detection-and-prevention" title="Permanent link">&para;</a></h3>
+<p>Technology used to monitor and analyze a computer and the network packets on the computer's network interface.</p>
+<h3 id="intrusion-detection-and-prevention-systems-idsips">Intrusion Detection and Prevention Systems (IDS/IPS)<a class="headerlink" href="#intrusion-detection-and-prevention-systems-idsips" title="Permanent link">&para;</a></h3>
+<p>Network security threat detection and prevention technologies that examine network traffic flows to detect and prevent vulnerability exploits.</p>
+<h3 id="honeypots">Honeypots<a class="headerlink" href="#honeypots" title="Permanent link">&para;</a></h3>
+<p>A network-attached system set up as a decoy to lure cyber-attackers and to detect, deflect, or study hacking attempts used to gain unauthorized access to information systems.</p>
+<h3 id="defense-in-depth">Defense-in-Depth<a class="headerlink" href="#defense-in-depth" title="Permanent link">&para;</a></h3>
+<p>A strategy that defends a network against attacks using several independent methods in a layered approach. Multiple layers provide redundancy in the event a security control fails or a vulnerability is exploited. (Originally a military strategy meant to slow down an enemy's advance, buying time for defenders to detect, reposition, and repel the attack.)</p>
+<h2 id="attack-vectors">Attack Vectors<a class="headerlink" href="#attack-vectors" title="Permanent link">&para;</a></h2>
+<h3 id="social-engineering">Social Engineering<a class="headerlink" href="#social-engineering" title="Permanent link">&para;</a></h3>
+<p>The psychological manipulation of people, with the end goal of tricking them into doing something they shouldn't — such as giving away confidential information.</p>
+<h3 id="malware">Malware<a class="headerlink" href="#malware" title="Permanent link">&para;</a></h3>
+<p>Malicious software that can take many forms; designed to disrupt, damage, and gain unauthorized access.</p>
+<h3 id="phishing">Phishing<a class="headerlink" href="#phishing" title="Permanent link">&para;</a></h3>
+<p>The act of sending emails that contain fraudulent information from a bad actor masquerading as a reputable entity, attempting to get the recipient to do something they shouldn't.</p>
+<h3 id="vishing">Vishing<a class="headerlink" href="#vishing" title="Permanent link">&para;</a></h3>
+<p>Similar to phishing, except it happens over the phone. Bad actors call and pose as a coworker or trusted institution — like a bank, supplier, or government agency — and obtain personal information by requesting the recipient "verify" information on file.</p>
+<h3 id="smishing">Smishing<a class="headerlink" href="#smishing" title="Permanent link">&para;</a></h3>
+<p>Using fake mobile text messages to trick people into downloading malware, sharing sensitive information, or sending money to cybercriminals.</p>
+<h3 id="botnet">Botnet<a class="headerlink" href="#botnet" title="Permanent link">&para;</a></h3>
+<p>A network of computers infected by malware that are under the control of a single bad actor, effectively forming an army of zombie computers.</p>
+<h3 id="distributed-denial-of-service-ddos">Distributed Denial of Service (DDoS)<a class="headerlink" href="#distributed-denial-of-service-ddos" title="Permanent link">&para;</a></h3>
+<p>Occurs when cybercriminals overload the resources of a website or system with data, making it unavailable to legitimate users.</p>
+<h3 id="advanced-persistent-threat-apt">Advanced Persistent Threat (APT)<a class="headerlink" href="#advanced-persistent-threat-apt" title="Permanent link">&para;</a></h3>
+<p>An ongoing set of stealthy and hidden attack processes and threats designed to infiltrate a system or network over an extended period.</p>
+<h3 id="ransomware">Ransomware<a class="headerlink" href="#ransomware" title="Permanent link">&para;</a></h3>
+<p>A type of malware that blocks access to computers or mobile devices, or encrypts electronic files, demanding a ransom payment to regain control of the data. Can be delivered through fake application updates, email attachments via phishing, or compromised websites.</p>
+<h2 id="identity-access-management">Identity &amp; Access Management<a class="headerlink" href="#identity-access-management" title="Permanent link">&para;</a></h2>
+<h3 id="authentication">Authentication<a class="headerlink" href="#authentication" title="Permanent link">&para;</a></h3>
+<p>Confirms your identity using something you have — a password, token, or biometrics.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Something you know</strong></td>
+<td>A password — kept secret and known only to you</td>
+</tr>
+<tr>
+<td><strong>Something you have</strong></td>
+<td>A token — physical (e.g., YubiKey) or soft (e.g., Google Authenticator), unique to the user</td>
+</tr>
+</tbody>
+</table>
+<h3 id="authorization">Authorization<a class="headerlink" href="#authorization" title="Permanent link">&para;</a></h3>
+<p>Grants access to data based upon the access required for the authenticated identity. It is recommended to follow the principle of <strong>least privilege</strong> — access to what is needed to accomplish the function of a job role and nothing more.</p>
+<h3 id="multifactor-authentication-mfa">Multifactor Authentication (MFA)<a class="headerlink" href="#multifactor-authentication-mfa" title="Permanent link">&para;</a></h3>
+<p>When a user must provide two or more pieces of evidence to verify their identity.</p>
+<h2 id="cryptography">Cryptography<a class="headerlink" href="#cryptography" title="Permanent link">&para;</a></h2>
+<h3 id="cryptography_1">Cryptography<a class="headerlink" href="#cryptography_1" title="Permanent link">&para;</a></h3>
+<p>A method of writing data using a secret code to mask it so that only intended recipients can view it.</p>
+<h3 id="encoding-obfuscation">Encoding (Obfuscation)<a class="headerlink" href="#encoding-obfuscation" title="Permanent link">&para;</a></h3>
+<p>An alternative representation of data that does not transform the data and provides no confidentiality or access restriction.</p>
+<h3 id="encryption">Encryption<a class="headerlink" href="#encryption" title="Permanent link">&para;</a></h3>
+<p>A reversible way of making data secret so it can only be converted back to an understandable form with a known secret value.</p>
+<h2 id="data-governance-roles">Data Governance Roles<a class="headerlink" href="#data-governance-roles" title="Permanent link">&para;</a></h2>
+<p>Three distinct roles govern the handling and protection of data:</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Data Owner</strong></td>
+<td>Determines the sensitivity of data and classifies it</td>
+</tr>
+<tr>
+<td><strong>Data Steward</strong></td>
+<td>Protects business data in accordance with the data owner's classification</td>
+</tr>
+<tr>
+<td><strong>Data Custodian</strong></td>
+<td>Manages the actual data and has direct information security responsibilities</td>
+</tr>
+</tbody>
+</table>
+<h3 id="data-custodian-responsibilities">Data Custodian Responsibilities<a class="headerlink" href="#data-custodian-responsibilities" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Identify requirements for the confidentiality, integrity, and availability of data</li>
+<li>Establish the nature and extent of authorized access and use of data</li>
+<li>Authorize specific individuals for access to data on a need-to-know basis</li>
+<li>Authorize role-based access to data</li>
+<li>Ensure accurate records are kept on authorizations</li>
+<li>Check the validity and proper operation of protective measures and authorizations</li>
+<li>Assist with internal and external audits</li>
+<li>Ensure access is removed when it is no longer needed</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["search.suggest", "search.highlight", "search.share", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.instant", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,550 @@
+/* ================================================================
+   GitHub README-inspired styling for Tech Memorandum (MkDocs)
+   ================================================================ */
+
+/* ── Google Fonts import (Inter + JetBrains Mono) ─────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ================================================================
+   LIGHT MODE — GitHub Light
+   ================================================================ */
+[data-md-color-scheme="default"] {
+  /* Header / navbar */
+  --md-primary-fg-color:           #24292f;
+  --md-primary-fg-color--light:    #444c56;
+  --md-primary-fg-color--dark:     #1b1f24;
+  --md-primary-bg-color:           #ffffff;
+  --md-primary-bg-color--light:    rgba(255,255,255,.7);
+
+  /* Accent (links, active tabs, highlights) */
+  --md-accent-fg-color:            #0969da;
+  --md-accent-fg-color--transparent: rgba(9,105,218,.1);
+  --md-accent-bg-color:            #ffffff;
+
+  /* Page canvas */
+  --md-default-bg-color:           #ffffff;
+  --md-default-fg-color:           #1f2328;
+  --md-default-fg-color--light:    #656d76;
+  --md-default-fg-color--lighter:  #8c959f;
+  --md-default-fg-color--lightest: #d0d7de;
+
+  /* Footer */
+  --md-footer-bg-color:            #f6f8fa;
+  --md-footer-fg-color:            #656d76;
+
+  /* GitHub-specific tokens */
+  --gh-link:                       #0969da;
+  --gh-link-visited:               #8250df;
+  --gh-code-bg:                    #f6f8fa;
+  --gh-code-border:                #d0d7de;
+  --gh-code-fg:                    #1f2328;
+  --gh-table-border:               #d0d7de;
+  --gh-table-header-bg:            #f6f8fa;
+  --gh-table-stripe-bg:            #f6f8fa;
+  --gh-blockquote-border:          #d0d7de;
+  --gh-blockquote-fg:              #656d76;
+  --gh-hr-color:                   #d0d7de;
+  --gh-badge-bg:                   #eef1f6;
+  --gh-badge-border:               #d0d7de;
+  --gh-admonition-note:            #0969da;
+  --gh-admonition-tip:             #1a7f37;
+  --gh-admonition-warning:         #9a6700;
+  --gh-admonition-danger:          #cf222e;
+}
+
+/* ================================================================
+   DARK MODE — GitHub Dark
+   ================================================================ */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:           #161b22;
+  --md-primary-fg-color--light:    #21262d;
+  --md-primary-fg-color--dark:     #0d1117;
+  --md-primary-bg-color:           #e6edf3;
+  --md-primary-bg-color--light:    rgba(230,237,243,.7);
+
+  --md-accent-fg-color:            #58a6ff;
+  --md-accent-fg-color--transparent: rgba(88,166,255,.1);
+  --md-accent-bg-color:            #0d1117;
+
+  --md-default-bg-color:           #0d1117;
+  --md-default-fg-color:           #e6edf3;
+  --md-default-fg-color--light:    #8d96a0;
+  --md-default-fg-color--lighter:  #6e7681;
+  --md-default-fg-color--lightest: #3d444d;
+
+  --md-footer-bg-color:            #161b22;
+  --md-footer-fg-color:            #8d96a0;
+
+  --gh-link:                       #58a6ff;
+  --gh-link-visited:               #bc8cff;
+  --gh-code-bg:                    #161b22;
+  --gh-code-border:                #30363d;
+  --gh-code-fg:                    #e6edf3;
+  --gh-table-border:               #30363d;
+  --gh-table-header-bg:            #161b22;
+  --gh-table-stripe-bg:            #161b22;
+  --gh-blockquote-border:          #3d444d;
+  --gh-blockquote-fg:              #9198a1;
+  --gh-hr-color:                   #3d444d;
+  --gh-badge-bg:                   #21262d;
+  --gh-badge-border:               #30363d;
+  --gh-admonition-note:            #58a6ff;
+  --gh-admonition-tip:             #3fb950;
+  --gh-admonition-warning:         #d29922;
+  --gh-admonition-danger:          #f85149;
+}
+
+/* ================================================================
+   LEFT SIDEBAR — explicit background so it responds to theme toggle
+   ================================================================ */
+.md-sidebar--primary,
+.md-sidebar--primary .md-sidebar__scrollwrap,
+.md-sidebar--primary .md-nav {
+  background-color: var(--md-default-bg-color);
+}
+
+[data-md-color-scheme="default"] .md-sidebar--primary,
+[data-md-color-scheme="default"] .md-sidebar--primary .md-sidebar__scrollwrap,
+[data-md-color-scheme="default"] .md-sidebar--primary .md-nav {
+  background-color: #f6f8fa;
+}
+
+[data-md-color-scheme="slate"] .md-sidebar--primary,
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-sidebar__scrollwrap,
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav {
+  background-color: #0d1117;
+}
+
+/* Sidebar nav title (site name strip at top of sidebar) */
+[data-md-color-scheme="default"] .md-sidebar--primary .md-nav__title {
+  background-color: #f6f8fa;
+  border-bottom: 1px solid #d0d7de;
+  color: #24292f;
+}
+
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__title {
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+  color: #e6edf3;
+}
+
+/* ================================================================
+   BASE TYPOGRAPHY
+   ================================================================ */
+.md-typeset {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+               Helvetica, Arial, sans-serif;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--md-default-fg-color);
+}
+
+/* ── Headings ─────────────────────────────────────────────────── */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+               Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--md-default-fg-color);
+  margin-top: 1.5em;
+  margin-bottom: .5em;
+}
+
+.md-typeset h1 {
+  font-size: 2em;
+  font-weight: 700;
+  padding-bottom: .3em;
+  border-bottom: 1px solid var(--gh-hr-color);
+}
+
+.md-typeset h2 {
+  font-size: 1.5em;
+  padding-bottom: .3em;
+  border-bottom: 1px solid var(--gh-hr-color);
+}
+
+.md-typeset h3 { font-size: 1.25em; }
+.md-typeset h4 { font-size: 1em; }
+.md-typeset h5 { font-size: .875em; }
+.md-typeset h6 {
+  font-size: .85em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ── Links ────────────────────────────────────────────────────── */
+.md-typeset a {
+  color: var(--gh-link);
+  text-decoration: none;
+  font-weight: 500;
+}
+.md-typeset a:hover {
+  text-decoration: underline;
+  color: var(--gh-link);
+}
+.md-typeset a:visited {
+  color: var(--gh-link-visited);
+}
+
+/* ── Horizontal rule ──────────────────────────────────────────── */
+.md-typeset hr {
+  border: none;
+  border-top: 1px solid var(--gh-hr-color);
+  margin: 1.5em 0;
+}
+
+/* ── Blockquote ───────────────────────────────────────────────── */
+.md-typeset blockquote {
+  border-left: 4px solid var(--gh-blockquote-border);
+  color: var(--gh-blockquote-fg);
+  padding: .5em 1em;
+  margin: 1em 0;
+  background: transparent;
+}
+.md-typeset blockquote p {
+  margin: 0;
+}
+
+/* ── Paragraphs & lists ───────────────────────────────────────── */
+.md-typeset p,
+.md-typeset li {
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset ul li::marker,
+.md-typeset ol li::marker {
+  color: var(--md-default-fg-color--light);
+}
+
+/* ================================================================
+   CODE — Inline & blocks
+   ================================================================ */
+
+/* Inline code */
+.md-typeset code:not([class*="language-"]) {
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas,
+               'Liberation Mono', Menlo, monospace;
+  background: var(--gh-code-bg);
+  border: 1px solid var(--gh-code-border);
+  border-radius: 6px;
+  color: var(--gh-code-fg);
+  font-size: .85em;
+  padding: .2em .45em;
+}
+
+/* Code blocks wrapper */
+.md-typeset pre {
+  background: var(--gh-code-bg) !important;
+  border: 1px solid var(--gh-code-border);
+  border-radius: 6px;
+  overflow: auto;
+}
+
+.md-typeset pre > code {
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas,
+               'Liberation Mono', Menlo, monospace !important;
+  font-size: .875em;
+  background: transparent !important;
+  border: none !important;
+  color: var(--gh-code-fg);
+  padding: 0;
+}
+
+/* Highlight.js / pymdownx block container */
+.md-typeset .highlight {
+  background: var(--gh-code-bg) !important;
+  border: 1px solid var(--gh-code-border);
+  border-radius: 6px;
+}
+.md-typeset .highlight pre {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0;
+  margin: 0;
+}
+
+/* Line numbers */
+.md-typeset .highlight .linenodiv pre {
+  background: transparent !important;
+  border: none !important;
+  color: var(--md-default-fg-color--lighter);
+  user-select: none;
+}
+
+/* Copy button */
+.md-typeset .md-clipboard {
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .md-clipboard:hover {
+  color: var(--gh-link);
+}
+
+/* ================================================================
+   TABLES — GitHub README style
+   ================================================================ */
+.md-typeset table {
+  border-collapse: collapse;
+  width: 100%;
+  overflow: auto;
+  display: table;
+  font-size: .9em;
+  margin: 1.25em 0;
+}
+
+.md-typeset table thead {
+  background: var(--gh-table-header-bg);
+}
+
+.md-typeset table th {
+  border: 1px solid var(--gh-table-border);
+  padding: 7px 13px;
+  font-weight: 600;
+  color: var(--md-default-fg-color);
+  text-align: left;
+}
+
+.md-typeset table td {
+  border: 1px solid var(--gh-table-border);
+  padding: 7px 13px;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset table tr:nth-child(2n) {
+  background: var(--gh-table-stripe-bg);
+}
+
+.md-typeset table tr:hover {
+  background: var(--md-accent-fg-color--transparent);
+}
+
+/* ================================================================
+   ADMONITIONS — GitHub alert colours
+   ================================================================ */
+.md-typeset .admonition.note,
+.md-typeset details.note {
+  border-color: var(--gh-admonition-note);
+}
+.md-typeset .admonition.note > .admonition-title,
+.md-typeset details.note > summary {
+  background: rgba(9,105,218,.1);
+  color: var(--gh-admonition-note);
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: var(--gh-admonition-tip);
+}
+.md-typeset .admonition.tip > .admonition-title,
+.md-typeset details.tip > summary {
+  background: rgba(26,127,55,.1);
+  color: var(--gh-admonition-tip);
+}
+
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-color: var(--gh-admonition-warning);
+}
+.md-typeset .admonition.warning > .admonition-title,
+.md-typeset details.warning > summary {
+  background: rgba(154,103,0,.1);
+  color: var(--gh-admonition-warning);
+}
+
+.md-typeset .admonition.danger,
+.md-typeset details.danger {
+  border-color: var(--gh-admonition-danger);
+}
+.md-typeset .admonition.danger > .admonition-title,
+.md-typeset details.danger > summary {
+  background: rgba(207,34,46,.1);
+  color: var(--gh-admonition-danger);
+}
+
+/* ================================================================
+   HEADER & NAVBAR
+   ================================================================ */
+.md-header {
+  background-color: var(--md-primary-fg-color);
+  box-shadow: none;
+  padding-top: .6rem;
+}
+
+.md-header__title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+.md-tabs {
+  background-color: var(--md-primary-fg-color);
+  border-bottom: 1px solid var(--gh-code-border);
+}
+
+.md-tabs__link {
+  font-family: 'Inter', sans-serif;
+  font-size: .73rem;
+  font-weight: 500;
+  opacity: .75;
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  opacity: 1;
+}
+
+/* ================================================================
+   SIDEBAR & NAVIGATION
+   ================================================================ */
+.md-nav__title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--md-default-fg-color--lighter);
+}
+
+.md-nav__link {
+  font-family: 'Inter', sans-serif;
+  font-size: .78rem;
+  color: var(--md-default-fg-color--light);
+  transition: color .15s ease;
+}
+
+.md-nav__link:hover,
+.md-nav__link--active {
+  color: var(--gh-link);
+}
+
+.md-nav__link--active {
+  font-weight: 600;
+}
+
+/* ================================================================
+   SEARCH
+   ================================================================ */
+.md-search__input {
+  font-family: 'Inter', sans-serif;
+  font-size: 14.5px;
+  background: var(--gh-code-bg);
+  border: 1px solid var(--gh-code-border);
+  border-radius: 6px;
+  color: var(--md-default-fg-color);
+}
+
+.md-search__input::placeholder {
+  font-size: 14.5px;
+  color: var(--md-default-fg-color--lighter);
+}
+
+/* ================================================================
+   CONTENT WIDTH — wider now that right sidebar is gone (toc.integrate)
+   ================================================================ */
+.md-content__inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem 2rem;
+}
+
+/* ================================================================
+   FOOTER
+   ================================================================ */
+.md-footer {
+  background-color: var(--md-footer-bg-color);
+  border-top: 1px solid var(--gh-hr-color);
+}
+
+.md-footer-meta {
+  background-color: var(--md-footer-bg-color);
+}
+
+.md-footer__link {
+  font-family: 'Inter', sans-serif;
+  color: var(--md-footer-fg-color);
+}
+
+/* ================================================================
+   LEFT SIDEBAR — hidden (navigation is via top tabs)
+   ================================================================ */
+.md-sidebar--primary {
+  display: none !important;
+}
+
+/* Expand content into the space the left sidebar used to occupy */
+@media screen and (min-width: 76.25em) {
+  .md-main__inner {
+    grid-template-columns: 0 minmax(0, 1fr) 12.1rem;
+  }
+  .md-content {
+    padding-left: 1.5rem;
+  }
+}
+
+/* ================================================================
+   RIGHT SIDEBAR — Table of Contents
+   ================================================================ */
+.md-sidebar--secondary .md-nav__title {
+  font-family: 'Inter', sans-serif;
+  font-size: .65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--md-default-fg-color--lighter);
+}
+
+.md-sidebar--secondary .md-nav__link {
+  font-family: 'Inter', sans-serif;
+  font-size: 14.5px;
+  color: var(--md-default-fg-color--light);
+  transition: color .15s ease;
+}
+
+.md-sidebar--secondary .md-nav__link:hover {
+  color: var(--gh-link);
+}
+
+.md-sidebar--secondary .md-nav__link--active {
+  color: var(--gh-link);
+  border-left: 2px solid var(--gh-link);
+  padding-left: .5em;
+  font-weight: 500;
+}
+
+/* ================================================================
+   BACK TO TOP BUTTON
+   ================================================================ */
+.md-top {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  border-radius: 6px;
+  font-family: 'Inter', sans-serif;
+  font-size: .8rem;
+  font-weight: 500;
+}
+
+/* ================================================================
+   MISC REFINEMENTS
+   ================================================================ */
+
+/* Smoother focus rings */
+*:focus-visible {
+  outline: 2px solid var(--gh-link);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* Tag / badge pill (used in search results) */
+.md-tag {
+  font-family: 'Inter', sans-serif;
+  background: var(--gh-badge-bg);
+  border: 1px solid var(--gh-badge-border);
+  border-radius: 2em;
+  color: var(--md-default-fg-color--light);
+  font-size: .7rem;
+  font-weight: 500;
+}
