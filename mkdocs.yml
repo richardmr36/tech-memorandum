@@ -1,0 +1,64 @@
+site_name: Tech Memorandum
+site_url: https://richardmr36.github.io/tech-memorandum/
+site_description: A personal quick-reference wiki for technical definitions
+site_author: richardmr36
+
+theme:
+  name: material
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - search.suggest
+    - search.highlight
+    - search.share
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - System Design & Architecture: system-design-and-architecture.md
+  - Data & Databases: data-and-databases.md
+  - Web & APIs: web-and-apis.md
+  - Cloud & DevOps: cloud-and-devops.md
+  - Spring & Java Frameworks: spring-and-java-frameworks.md
+  - Software Testing: software-testing.md
+  - General Programming Concepts: general-programming-concepts.md
+  - Observability & Distributed Systems: observability-and-distributed-systems.md
+  - Engineering Processes: engineering-processes.md
+  - Data Formats & Standards: data-formats-and-standards.md
+  - Security & Cybersecurity: security-and-cybersecurity.md

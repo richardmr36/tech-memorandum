@@ -1,0 +1,11 @@
+# Editor
+.vscode/
+
+# Temp files
+tmp/
+
+# MkDocs build output
+site/
+
+# Pyenv
+.python-version
